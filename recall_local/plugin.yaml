@@ -1,0 +1,4 @@
+name: recall_local
+version: 0.2.0
+description: Private SQLite and BGE passage recall for a single-user Hermes profile.
+requires_hermes: ">=1.0.3"
